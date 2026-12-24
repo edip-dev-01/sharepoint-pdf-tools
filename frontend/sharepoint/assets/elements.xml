@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+  <!-- One registration exposes BOTH commands in the command bar and context menu. -->
+  <CustomAction Title="PDF Tools (development mock)" RegistrationId="101"
+    RegistrationType="List" Location="ClientSideExtension.ListViewCommandSet"
+    ClientSideComponentId="0c119dbe-62b6-4ada-968b-6bb1798ffeed"
+    ClientSideComponentProperties="{}" />
+</Elements>

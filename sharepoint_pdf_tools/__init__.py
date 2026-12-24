@@ -1,1 +1,1 @@
-"""Non-executing policy scaffold for PDF derivative planning."""
+"""Policy planning and synthetic-only PDF derivative experiments."""

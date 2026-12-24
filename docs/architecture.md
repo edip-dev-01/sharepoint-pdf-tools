@@ -2,10 +2,11 @@
 
 ## Current boundary
 
-The only implementation is a pure policy evaluator. It accepts a synthetic or
-caller-provided boolean metadata snapshot and returns an immutable plan plus a
-small audit summary. It reads no documents, writes no derivatives and contacts no
-service. No engine or connector dependency has been selected.
+The policy evaluator remains a non-authoritative planner. A synthetic-only local
+runner now exercises real PDF greyscale and a restricted plain MSG renderer; an
+optional Office adapter and mock frontend are present. See README for exact
+working, unverified and unsupported portions. No trusted connector or sandbox
+exists, so untrusted operation is refused.
 
 ## Policy contract
 
@@ -24,7 +25,7 @@ original. Overwrite, delete and in-place new-version requests are denied. No
 operation deletes a source. A derivative is not a way around retention or access
 restrictions. No allow decision here proves real policy authorization.
 
-## Future flow (not implemented)
+## Production flow (not implemented)
 
 1. A least-privilege SharePoint connector obtains authoritative source version,
    retention, hold, record, protection, signature and access metadata. Missing,
@@ -55,6 +56,5 @@ restrictions. No allow decision here proves real policy authorization.
       fresh policy checks, preserving prior versions. Never deletion or destructive
       overwrite. Held, record, protected and signed cases stay denied.
 
-Deployment and compliance assessment are outside this scaffold. Selecting an
-engine requires license compatibility review; MIT covers only this original code,
-not future third-party software.
+Deployment and compliance assessment are outside this prototype. See engines.md
+for selections and separate licensing obligations; MIT covers original code only.
