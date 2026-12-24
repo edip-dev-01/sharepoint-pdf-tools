@@ -1,0 +1,24 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/command-set-extension-manifest.schema.json",
+  "id": "0c119dbe-62b6-4ada-968b-6bb1798ffeed",
+  "alias": "PdfToolsCommandSet",
+  "componentType": "Extension",
+  "extensionType": "ListViewCommandSet",
+  "version": "0.1.0",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "items": {
+    "PDF": {
+      "title": {
+        "default": "Create PDF (demo)"
+      },
+      "type": "command"
+    },
+    "GREYSCALE": {
+      "title": {
+        "default": "Create greyscale PDF (demo)"
+      },
+      "type": "command"
+    }
+  }
+}
